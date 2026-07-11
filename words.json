@@ -1,0 +1,134 @@
+[
+ {
+  "word": "accommodate",
+  "meaning": "容纳；满足（需求）；为…提供住宿",
+  "keywords": ["容纳", "满足", "提供住宿", "迁就", "适应"],
+  "tip": "词根：ac(加强)+com(共同)+mod(模式) → 调成大家都合适的模式 → 容纳、迁就。\n画面：酒店前台说\"我们装得下你们全团，还能照顾你的特殊要求\"。\n一句话：accommodate = 装得下 + 迁就得了。",
+  "examples": [
+   {"en": "The community center can accommodate up to 200 people.", "zh": "社区中心最多能容纳200人。"},
+   {"en": "We will do our best to accommodate your schedule.", "zh": "我们会尽量配合你的时间安排。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "appliance",
+  "meaning": "家用电器",
+  "keywords": ["电器", "家电"],
+  "tip": "词根：apply(应用)+ance → 家里\"应用\"起来干活的东西 → 家电。\n画面：搬进新公寓，逐个检查冰箱、炉子、洗衣机——这些都是 appliances。\n一句话：appliance = 插电干活的家伙。",
+  "examples": [
+   {"en": "The landlord replaced all the old appliances in the kitchen.", "zh": "房东把厨房里的旧家电全都换掉了。"},
+   {"en": "Energy-efficient appliances can lower your hydro bill.", "zh": "节能家电能降低你的电费。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "commute",
+  "meaning": "通勤；上下班往返",
+  "keywords": ["通勤", "上下班"],
+  "tip": "画面：每天早上挤地铁，从家挪到公司，晚上再挪回来——这个来回就是 commute。\n对比：travel 是旅行，commute 专指上下班的固定往返。\n一句话：commute = 上班路上那趟固定的来回。",
+  "examples": [
+   {"en": "My daily commute takes about 45 minutes by SkyTrain.", "zh": "我每天坐天车通勤大约45分钟。"},
+   {"en": "Working from home saves me the long commute downtown.", "zh": "在家办公省去了去市中心的长途通勤。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "deteriorate",
+  "meaning": "恶化；变坏",
+  "keywords": ["恶化", "变坏", "退化", "变差"],
+  "tip": "词根：de(向下)+terior(更坏) → 一路向下滑 → 恶化。\n画面：一栋没人维护的老房子，油漆剥落、屋顶漏水，一年比一年破。\n一句话：deteriorate = 越来越糟。常形容健康、天气、关系。",
+  "examples": [
+   {"en": "The weather deteriorated quickly in the afternoon.", "zh": "下午天气迅速恶化。"},
+   {"en": "His health began to deteriorate after he stopped exercising.", "zh": "他停止锻炼后健康开始变差。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "eligible",
+  "meaning": "有资格的；符合条件的",
+  "keywords": ["有资格", "符合条件", "合格"],
+  "tip": "词根：e(出)+lig(挑选，同 elect 选举)+ible(可…的) → 可以被挑出来的 → 有资格的。\n画面：申请福利时工作人员核对名单：\"你在名单上，有资格申请。\"\n一句话：eligible = 够条件、在名单上。搭配 eligible for。",
+  "examples": [
+   {"en": "Only permanent residents are eligible for this benefit.", "zh": "只有永久居民才有资格享受这项福利。"},
+   {"en": "You may be eligible for a full refund.", "zh": "你可能有资格获得全额退款。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "landlord",
+  "meaning": "房东",
+  "keywords": ["房东"],
+  "tip": "拆词：land(土地)+lord(领主) → 土地的主人 → 房东。\n对比：landlord 房东 ↔ tenant 租客；女房东 landlady。\n一句话：写投诉信十有八九是写给 landlord 的。",
+  "examples": [
+   {"en": "I emailed my landlord about the leaking faucet.", "zh": "我给房东发邮件说水龙头漏水的事。"},
+   {"en": "The landlord agreed to lower the rent by fifty dollars.", "zh": "房东同意把房租降50块。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "mandatory",
+  "meaning": "强制的；必须的",
+  "keywords": ["强制", "必须", "义务"],
+  "tip": "词根：mand(命令，同 command)+atory → 带命令性质的 → 强制的。\n对比：mandatory 必须做 ↔ optional 可做可不做。\n一句话：mandatory = 没得商量，必须做。",
+  "examples": [
+   {"en": "Attendance at the safety training is mandatory for all staff.", "zh": "所有员工必须参加安全培训。"},
+   {"en": "Wearing a seatbelt is mandatory in Canada.", "zh": "在加拿大系安全带是强制性的。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "negotiate",
+  "meaning": "谈判；协商",
+  "keywords": ["谈判", "协商", "商量", "磋商"],
+  "tip": "词根：neg(不)+oti(闲暇)+ate → 忙得没有闲暇 → 忙着谈生意 → 谈判。\n画面：租房时跟房东坐下来磨价格：\"能不能便宜50块？\"——这就是 negotiate。\n一句话：negotiate = 坐下来谈条件。谈房租、谈工资都用它。",
+  "examples": [
+   {"en": "I negotiated a better price with the moving company.", "zh": "我和搬家公司谈了个更好的价格。"},
+   {"en": "The union is negotiating a new contract with the employer.", "zh": "工会正在和雇主协商新合同。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "pedestrian",
+  "meaning": "行人",
+  "keywords": ["行人"],
+  "tip": "词根：ped(脚，同 pedal 踏板)+estrian → 靠脚走路的人 → 行人。\n画面：路口红灯，一群 pedestrians 站在人行横道（pedestrian crossing）前等灯。\n一句话：pedestrian = 用脚（ped）走路的人。",
+  "examples": [
+   {"en": "The city added new crosswalks to protect pedestrians.", "zh": "市里新增了人行横道来保护行人。"},
+   {"en": "A pedestrian was nearly hit at that busy intersection.", "zh": "一名行人在那个繁忙的路口差点被撞。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "refund",
+  "meaning": "退款；退钱",
+  "keywords": ["退款", "退钱"],
+  "tip": "词根：re(回)+fund(资金) → 钱流回你口袋 → 退款。\n对比：refund 退钱 ↔ exchange 换货 ↔ return 退货。\n一句话：投诉信万能句——I would like to request a full refund.",
+  "examples": [
+   {"en": "I asked the store for a full refund.", "zh": "我要求商店全额退款。"},
+   {"en": "You will receive your refund within five business days.", "zh": "退款将在5个工作日内到账。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "renovate",
+  "meaning": "翻新；装修",
+  "keywords": ["翻新", "装修", "整修"],
+  "tip": "词根：re(重新)+nov(新，同 novel)+ate → 重新变新 → 翻新。\n画面：老厨房拆掉重装，换橱柜换地板，焕然一新。\n一句话：renovate = 旧的翻成新的。名词 renovation。",
+  "examples": [
+   {"en": "We plan to renovate the kitchen next spring.", "zh": "我们打算明年春天翻新厨房。"},
+   {"en": "The library was closed for six months while it was being renovated.", "zh": "图书馆因翻新关闭了六个月。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ },
+ {
+  "word": "subscription",
+  "meaning": "订阅；订购（服务）",
+  "keywords": ["订阅", "订购", "会员"],
+  "tip": "词根：sub(下面)+script(写)+ion → 在合同下面签名 → 签约订购 → 订阅。\n画面：健身房会员、Netflix、杂志——每月自动扣钱的都是 subscription。\n一句话：subscription = 签了名按期扣钱的服务。取消用 cancel。",
+  "examples": [
+   {"en": "I cancelled my gym subscription to save money.", "zh": "为了省钱我取消了健身房会员。"},
+   {"en": "The magazine subscription renews automatically every year.", "zh": "杂志订阅每年自动续订。"}
+  ],
+  "level": 0, "due": "2026-07-11", "added": "2026-07-11", "wrong_count": 0, "right_count": 0
+ }
+]

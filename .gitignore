@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+debug.log
+settings.json
+words.json.tmp
+words.备份*.json
+*.backup*.json
