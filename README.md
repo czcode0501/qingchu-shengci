@@ -1,4 +1,4 @@
-# 清除生词 (Qingchu Shengci)
+# 清除生词 Custom vocabulary book
 
 一款基于**记忆曲线（间隔重复）**的桌面背单词软件，为思培（CELPIP）等英语考试备考而生，也适用于任何英语词汇学习。用 Python + tkinter 编写，单文件、本地数据、开箱即用。
 
