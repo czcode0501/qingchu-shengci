@@ -1,8 +1,20 @@
-# 清除生词 Custom vocabulary book
+# 📚 清除生词 — Custom Vocabulary Book
+
+[![Category: Education & Learning](https://img.shields.io/badge/Category-Education%20%26%20Learning-32CD32)](https://github.com/czcode0501)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> **分类：📚 教育 & 学习工具** — 本项目属于 `教育 / 学习工具` 类别。
 
 一款基于**记忆曲线（间隔重复）**的桌面背单词软件，为思培（CELPIP）等英语考试备考而生，也适用于任何英语词汇学习。用 Python + tkinter 编写，单文件、本地数据、开箱即用。
 
 A spaced-repetition vocabulary trainer for CELPIP (and general English learning), built with Python + tkinter. Single file, local data, zero setup beyond `pip install`.
+
+## 📂 Project Classification
+
+| Category | Description |
+|----------|-------------|
+| 📚 **Education & Learning** | Spaced-repetition vocabulary trainer for English exam preparation (CELPIP, etc.) |
 
 ## 功能特性
 
